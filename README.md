@@ -19,6 +19,14 @@
 
 <table>
   <tr>
+    <td width="46%"><a href="https://github.com/vic10us/nu-matrix"><img src="./profile/shots/nu-matrix.webp" alt="nu-matrix Router: devices, apps, a mixer and a plugin wired together on a node canvas"></a></td>
+    <td>
+      <b><a href="https://github.com/vic10us/nu-matrix">nu-matrix</a></b><br>
+      Real-time audio routing for Windows: a routing grid and a node-based router with per-app capture, VST3/VST2/CLAP plugin hosting, virtual ASIO devices and VBAN. Reads and writes VB-Audio Matrix settings.<br>
+      <sub><code>Rust</code> <code>Windows</code> <code>audio</code> <code>VBAN</code></sub>
+    </td>
+  </tr>
+  <tr>
     <td width="46%"><a href="https://rock-atlas.com"><img src="./profile/shots/rock-atlas.webp" alt="Rock Atlas home page"></a></td>
     <td>
       <b><a href="https://rock-atlas.com">Rock Atlas</a></b><br>
